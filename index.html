@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Nithin Nayak | Exocad Designer | CAD CAM Specialist India</title>
+
+<meta name="description" content="Nithin Nayak is a professional Exocad designer and CAD CAM specialist in India providing high-quality dental restorations, smile design, and digital dentistry solutions.">
+<meta name="keywords" content="Exocad designer India, CAD CAM dental, dental lab designer, smile design, digital dentistry, Andhra Pradesh dental designer">
+<meta name="author" content="Nithin Nayak">
+
+<!-- Open Graph -->
+<meta property="og:title" content="Nithin Nayak | Digital Dental Expert">
+<meta property="og:description" content="Premium Exocad and CAD CAM dental designing services.">
+
+<!-- Schema -->
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Person",
+ "name": "Nithin Nayak",
+ "jobTitle": "Exocad Designer",
+ "description": "Digital dental designer specializing in CAD CAM and Exocad workflows",
+ "skills": ["Exocad","CAD CAM","Smile Design","Implants"]
+}
+</script>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+
+<style>
+body {
+ margin:0;
+ font-family:'Poppins',sans-serif;
+ color:#fff;
+ overflow-x:hidden;
+ background: linear-gradient(-45deg,#000,#001f1c,#000);
+ background-size:400% 400%;
+ animation:bg 10s infinite;
+}
+@keyframes bg{
+0%{background-position:0%}
+50%{background-position:100%}
+100%{background-position:0%}
+}
+
+/* Video */
+#bgVideo{
+position:fixed;
+min-width:100%;
+min-height:100%;
+z-index:-2;
+object-fit:cover;
+opacity:0.25;
+}
+
+/* Overlay */
+body::before{
+content:"";
+position:fixed;
+inset:0;
+background:rgba(0,0,0,0.7);
+z-index:-1;
+}
+
+/* Hero */
+.hero{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+}
+
+.hero h1{
+font-size:70px;
+background:linear-gradient(90deg,#00ffd5,#fff,#00ffd5);
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent;
+animation:shine 4s linear infinite;
+}
+@keyframes shine{
+0%{background-position:0%}
+100%{background-position:200%}
+}
+
+.hero p{
+max-width:700px;
+color:#bbb;
+}
+
+/* Stats */
+.stats{
+display:flex;
+gap:40px;
+margin-top:30px;
+flex-wrap:wrap;
+justify-content:center;
+}
+.stat h3{
+color:#00ffd5;
+}
+
+/* Section */
+.section{
+padding:80px 20px;
+text-align:center;
+}
+
+/* Cards */
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+padding:20px;
+}
+
+.card{
+background:rgba(255,255,255,0.05);
+padding:25px;
+border-radius:15px;
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+box-shadow:0 0 30px rgba(0,255,213,0.3);
+}
+
+/* Mouse glow */
+.cursor-glow{
+position:fixed;
+width:250px;
+height:250px;
+background:radial-gradient(circle,rgba(0,255,213,0.25),transparent);
+border-radius:50%;
+pointer-events:none;
+transform:translate(-50%,-50%);
+}
+
+/* Floating */
+.floating{
+position:absolute;
+border-radius:50%;
+background:radial-gradient(circle,rgba(0,255,213,0.2),transparent);
+animation:float 6s infinite;
+}
+.small{width:80px;height:80px;top:20%;left:10%;}
+.medium{width:120px;height:120px;top:60%;left:80%;}
+.large{width:180px;height:180px;top:40%;left:50%;}
+
+@keyframes float{
+0%,100%{transform:translateY(0)}
+50%{transform:translateY(-40px)}
+}
+
+footer{
+text-align:center;
+padding:30px;
+color:#777;
+}
+</style>
+</head>
+
+<body>
+
+<video autoplay muted loop id="bgVideo">
+<source src="https://cdn.coverr.co/videos/coverr-dental-lab-work-5175/1080p.mp4" type="video/mp4">
+</video>
+
+<div class="cursor-glow"></div>
+
+<div class="floating small"></div>
+<div class="floating medium"></div>
+<div class="floating large"></div>
+
+<section class="hero">
+<h1>NITHIN NAYAK</h1>
+<p>
+Leading Exocad designer in India specializing in CAD CAM dental workflows, smile design, and implant restorations. Delivering precision, aesthetics, and world-class digital dentistry solutions.
+</p>
+
+<div class="stats">
+<div class="stat"><h3>500+</h3><p>Cases</p></div>
+<div class="stat"><h3>5★</h3><p>Rating</p></div>
+<div class="stat"><h3>3+</h3><p>Years</p></div>
+</div>
+</section>
+
+<section class="section">
+<h2>Exocad Designer in India</h2>
+<p>
+Nithin Nayak is a professional dental CAD CAM designer specializing in Exocad software. He provides high-quality dental restorations, digital smile design, and implant solutions trusted by clinics.
+</p>
+</section>
+
+<section class="section">
+<h2>Services</h2>
+<div class="grid">
+<div class="card"><h3>Exocad Design</h3><p>Precise anatomical modeling</p></div>
+<div class="card"><h3>CAD CAM</h3><p>Digital to production workflow</p></div>
+<div class="card"><h3>Smile Design</h3><p>Aesthetic smile creation</p></div>
+</div>
+</section>
+
+<footer>
+© 2026 Nithin Nayak | Exocad Designer India
+</footer>
+
+<script>
+const glow=document.querySelector('.cursor-glow');
+document.addEventListener('mousemove',e=>{
+glow.style.left=e.clientX+'px';
+glow.style.top=e.clientY+'px';
+});
+</script>
+
+</body>
+</html>
